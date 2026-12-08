@@ -1,0 +1,17 @@
+{
+  "name":"loom-inspection-lab",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":"22.23.4"},
+  "scripts":{
+    "test":"node --test --test-concurrency=1 tests/*.test.js",
+    "build":"node loom.js build",
+    "start":"node loom.js serve",
+    "acceptance":"node loom.js accept"
+  },
+  "dependencies":{
+    "playwright-core":"1.56.0",
+    "rollup":"3.29.5"
+  }
+}

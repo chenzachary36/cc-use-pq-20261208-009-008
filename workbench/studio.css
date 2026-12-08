@@ -1,0 +1,25 @@
+* {box-sizing:border-box}
+body {background:#edf1f4;color:#20323c;font:16px system-ui,sans-serif;margin:0}
+header {align-items:center;background:#163c54;color:white;display:flex;justify-content:space-between;padding:1rem 5vw;gap:1rem}
+h1 {font-size:1.65rem;margin:.2rem 0}
+header p {margin:.35rem 0;color:#dbebf4}
+header a {color:white;margin-inline:.35rem}
+main {margin:1rem auto;width:min(94%,1180px)}
+#status {min-height:1.5rem}
+#tiles,.controls {display:flex;flex-wrap:wrap;gap:.4rem;padding:.65rem;background:white;border-bottom:1px solid #d4e0e7}
+button,select,input,textarea {font:inherit;border:1px solid #9eafba;border-radius:.3rem;background:white;color:inherit;padding:.4rem .55rem}
+button {cursor:pointer}
+button[aria-pressed=true],#submit {background:#175472;color:white}
+button:disabled {opacity:.52;cursor:default}
+.controls {align-items:center}
+.picture {background:#e0e9ee;padding:1rem;min-height:10rem}
+canvas {display:block;max-width:100%;height:auto;image-rendering:pixelated;background:white}
+canvas[hidden] {display:none}
+#workspace-tools {background:white;padding:1rem}
+#workspace-tools:empty {display:none}
+.histogram {display:flex;align-items:end;height:86px;gap:2px;background:#f2f6fa;padding:3px;max-width:460px}
+.histogram span {flex:1;background:#44799d}
+.record {display:flex;align-items:center;gap:.7rem;padding:.35rem;border-bottom:1px solid #e0e9ee}
+#review-detail {margin-top:.5rem}
+#review-detail textarea {display:block;width:min(100%,500px);margin:.6rem 0}
+#review-detail li {margin-block:.3rem}
