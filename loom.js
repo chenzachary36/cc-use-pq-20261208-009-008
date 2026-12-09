@@ -30,6 +30,12 @@ async function main() {
     console.log(summarize(report));
     console.log(directory);
     if (!report.passed) process.exitCode = 2;
+  } else if (name === 'recovery') {
+    const {runRecoveryAudit,summarizeRecovery} = await import('./lab/recovery.js');
+    const {report,directory} = await runRecoveryAudit({output:values.output ?? 'results/recovery'});
+    console.log(summarizeRecovery(report));
+    console.log(directory);
+    if (!report.passed) process.exitCode = 2;
   } else if (name === 'report') {
     const report = JSON.parse(await readFile(values.report,'utf8'));
     verifyReport(report);

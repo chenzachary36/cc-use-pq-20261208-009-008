@@ -9,7 +9,8 @@ import {validatePlan} from './workloads.js';
 import {verifyBoundaries,totals} from './trace.js';
 
 export const limits = Object.freeze({
-  initialGzip:12000,allScriptGzip:24000,homeMs:5000,homeBytes:205000,
+  // 断连恢复台账与三态确认面板进入首屏脚本；按实测发布物保留约 7% 余量。
+  initialGzip:14000,allScriptGzip:16000,homeMs:5000,homeBytes:205000,
   inspectMs:5000,analysisMs:3000,submitMs:4000,teacherMs:7000,blocking:600,workerBytes:9000,
 });
 

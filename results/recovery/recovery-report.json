@@ -1,0 +1,1134 @@
+{
+  "schema": 1,
+  "kind": "loom-recovery-acceptance",
+  "createdAt": "2026-12-09T01:05:33.525Z",
+  "build": {
+    "id": "6c24f9a56a85a15f97058ed3258e72c03147fb15ce93c5aa7a3b375e36bb66c3",
+    "mode": "modular"
+  },
+  "browser": "Chromium 1194 (141.0.7390.37) headless",
+  "scenarios": [
+    {
+      "name": "pre-commit-interrupt",
+      "title": "首次提交在存储前中断",
+      "fault": "pre-commit-abort",
+      "roll": "plain-8",
+      "dataDirectory": "/tmp/loom-recovery-data-ZDyvuZ",
+      "profileDirectory": "/tmp/loom-recovery-profile-N6jb2l",
+      "passed": true,
+      "operation": {
+        "request": "c569ea41-1270-4ff4-8f63-f4978780107d",
+        "student": "student-demo",
+        "id": "student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+        "marks": [
+          {
+            "tile": "swatch-02",
+            "kind": "break",
+            "x": 186,
+            "y": 180
+          },
+          {
+            "tile": "swatch-03",
+            "kind": "stain",
+            "x": 272,
+            "y": 99
+          }
+        ]
+      },
+      "firstSendUnknownMs": 62,
+      "firstPhase": {
+        "clientPhase": "unknown",
+        "routeFetchStatus": null,
+        "serverRequests": [],
+        "serverRecordCount": 0,
+        "disk": {
+          "exists": false,
+          "count": 0,
+          "ids": []
+        },
+        "clientFailures": [
+          {
+            "error": "net::ERR_FAILED"
+          }
+        ],
+        "pageErrors": []
+      },
+      "reopenSettleMs": 47,
+      "reopen": {
+        "phase": "missing",
+        "confirmClientMs": 3,
+        "serverRequests": [
+          {
+            "path": "/",
+            "method": "GET",
+            "status": 200,
+            "bytes": 626,
+            "elapsed": 0
+          },
+          {
+            "path": "/studio.css",
+            "method": "GET",
+            "status": 200,
+            "bytes": 1430,
+            "elapsed": 0
+          },
+          {
+            "path": "/js/studio.4a5d9445.js",
+            "method": "GET",
+            "status": 200,
+            "bytes": 11619,
+            "elapsed": 0
+          },
+          {
+            "path": "/api/roll",
+            "method": "GET",
+            "status": 200,
+            "bytes": 401,
+            "elapsed": 0
+          },
+          {
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "method": "GET",
+            "status": 404,
+            "bytes": 27,
+            "elapsed": 0
+          },
+          {
+            "path": "/tiles/plain-8/swatch-03",
+            "method": "GET",
+            "status": 200,
+            "bytes": 129024,
+            "elapsed": 0
+          },
+          {
+            "path": "/favicon.ico",
+            "method": "GET",
+            "status": 204,
+            "bytes": 0,
+            "elapsed": 0
+          }
+        ],
+        "net": [
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/",
+            "status": 200
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/studio.css",
+            "postBytes": 0
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/studio.css",
+            "status": 200
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "status": 200
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/api/roll",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/api/roll",
+            "status": 200
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "postBytes": 0
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "status": 404
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "status": 200
+          }
+        ]
+      },
+      "reloadRestored": true,
+      "evidence": {
+        "tiles": [
+          {
+            "tile": "swatch-02",
+            "width": 416,
+            "height": 288,
+            "marks": 1,
+            "bytes": 119808,
+            "yellowPixels": 99,
+            "backgroundProbeMatch": true
+          },
+          {
+            "tile": "swatch-03",
+            "width": 448,
+            "height": 288,
+            "marks": 1,
+            "bytes": 129024,
+            "yellowPixels": 98,
+            "backgroundProbeMatch": true
+          }
+        ],
+        "markRows": 2
+      },
+      "evidenceTileRequests": [
+        {
+          "path": "/tiles/plain-8/swatch-02",
+          "status": 200,
+          "bytes": 119808
+        },
+        {
+          "path": "/tiles/plain-8/swatch-03",
+          "status": 200,
+          "bytes": 129024
+        }
+      ],
+      "offlineResend": {
+        "phase": "unknown",
+        "serverRequests": [],
+        "failures": "net::ERR_INTERNET_DISCONNECTED"
+      },
+      "onlineConfirmRequests": [
+        {
+          "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+          "method": "GET",
+          "status": 404,
+          "bytes": 27,
+          "elapsed": 0
+        },
+        {
+          "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+          "method": "GET",
+          "status": 404,
+          "bytes": 27,
+          "elapsed": 0
+        }
+      ],
+      "resendWaitMs": 126,
+      "resendClientMs": 13,
+      "recoveryPostRequests": [
+        {
+          "path": "/api/submissions",
+          "method": "POST",
+          "status": 200,
+          "bytes": 119,
+          "elapsed": 3
+        }
+      ],
+      "teacherReview": {
+        "state": "accepted",
+        "revision": 2,
+        "note": "存储前中断工况：原标记范围核对无误，通过。"
+      },
+      "recheckRequests": [
+        {
+          "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+          "method": "GET",
+          "status": 200,
+          "bytes": 465,
+          "elapsed": 0
+        }
+      ],
+      "recheckClientMs": 16,
+      "studentDetail": "服务已保存该记录，教师复核状态：教师已通过（版本 revision 2）；教师意见：存储前中断工况：原标记范围核对无误，通过。",
+      "countsAfterTeacherReview": 1,
+      "newDraft": {
+        "request": "eecb48cb-7894-44c0-ab52-7faec2891722",
+        "id": "student-demo.eecb48cb-7894-44c0-ab52-7faec2891722",
+        "marks": 2,
+        "receiptId": "student-demo.eecb48cb-7894-44c0-ab52-7faec2891722"
+      },
+      "forkSubmitRequests": [
+        {
+          "path": "/api/submissions",
+          "method": "POST",
+          "status": 200,
+          "bytes": 119,
+          "elapsed": 1
+        }
+      ],
+      "teacherCountAfterFork": 2,
+      "finalRecords": [
+        {
+          "id": "student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+          "state": "accepted",
+          "revision": 2,
+          "marked": 2
+        },
+        {
+          "id": "student-demo.eecb48cb-7894-44c0-ab52-7faec2891722",
+          "state": "submitted",
+          "revision": 1,
+          "marked": 2
+        }
+      ],
+      "netSummary": {
+        "requests": [
+          {
+            "method": "GET",
+            "path": "/",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-02",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "postBytes": 0
+          },
+          {
+            "method": "POST",
+            "path": "/api/submissions",
+            "postBytes": 205
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "postBytes": 0
+          },
+          {
+            "method": "POST",
+            "path": "/api/submissions",
+            "postBytes": 205
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "postBytes": 0
+          },
+          {
+            "method": "POST",
+            "path": "/api/submissions",
+            "postBytes": 205
+          }
+        ],
+        "responses": [
+          {
+            "method": "GET",
+            "path": "/",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "status": 404
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "status": 404
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-02",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "status": 404
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "status": 404
+          },
+          {
+            "method": "POST",
+            "path": "/api/submissions",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+            "status": 200
+          },
+          {
+            "method": "POST",
+            "path": "/api/submissions",
+            "status": 200
+          }
+        ],
+        "failures": [
+          {
+            "path": "/api/submissions",
+            "error": "net::ERR_INTERNET_DISCONNECTED"
+          }
+        ],
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "post-commit-response-lost",
+      "title": "记录落盘后响应不可达",
+      "fault": "post-commit-response-lost",
+      "roll": "plain-8",
+      "dataDirectory": "/tmp/loom-recovery-data-nZnXRL",
+      "profileDirectory": "/tmp/loom-recovery-profile-96H6Pt",
+      "passed": true,
+      "operation": {
+        "request": "6b3af619-d0e6-49d5-b705-f635dea5fcad",
+        "student": "student-demo",
+        "id": "student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+        "marks": [
+          {
+            "tile": "swatch-02",
+            "kind": "break",
+            "x": 186,
+            "y": 180
+          },
+          {
+            "tile": "swatch-03",
+            "kind": "stain",
+            "x": 272,
+            "y": 99
+          },
+          {
+            "tile": "swatch-04",
+            "kind": "knot",
+            "x": 110,
+            "y": 180
+          }
+        ]
+      },
+      "firstSendUnknownMs": 63,
+      "firstPhase": {
+        "clientPhase": "unknown",
+        "routeFetchStatus": 200,
+        "serverRequests": [
+          {
+            "path": "/api/submissions",
+            "method": "POST",
+            "status": 200,
+            "bytes": 119,
+            "elapsed": 1
+          }
+        ],
+        "serverRecordCount": 1,
+        "disk": {
+          "exists": true,
+          "schema": 1,
+          "roll": "plain-8",
+          "count": 1,
+          "ids": [
+            "student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad"
+          ]
+        },
+        "clientFailures": [
+          {
+            "error": "net::ERR_CONNECTION_FAILED"
+          }
+        ],
+        "pageErrors": []
+      },
+      "reopenSettleMs": 43,
+      "reopen": {
+        "phase": "persisted",
+        "confirmClientMs": 7,
+        "serverRequests": [
+          {
+            "path": "/",
+            "method": "GET",
+            "status": 200,
+            "bytes": 626,
+            "elapsed": 0
+          },
+          {
+            "path": "/studio.css",
+            "method": "GET",
+            "status": 200,
+            "bytes": 1430,
+            "elapsed": 0
+          },
+          {
+            "path": "/js/studio.4a5d9445.js",
+            "method": "GET",
+            "status": 200,
+            "bytes": 11619,
+            "elapsed": 0
+          },
+          {
+            "path": "/api/roll",
+            "method": "GET",
+            "status": 200,
+            "bytes": 401,
+            "elapsed": 0
+          },
+          {
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "method": "GET",
+            "status": 200,
+            "bytes": 447,
+            "elapsed": 0
+          },
+          {
+            "path": "/tiles/plain-8/swatch-04",
+            "method": "GET",
+            "status": 200,
+            "bytes": 110592,
+            "elapsed": 0
+          },
+          {
+            "path": "/favicon.ico",
+            "method": "GET",
+            "status": 204,
+            "bytes": 0,
+            "elapsed": 0
+          }
+        ],
+        "net": [
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/",
+            "status": 200
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/studio.css",
+            "postBytes": 0
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/studio.css",
+            "status": 200
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "status": 200
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/api/roll",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/api/roll",
+            "status": 200
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "postBytes": 0
+          },
+          {
+            "type": "request",
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "postBytes": 0
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "status": 200
+          },
+          {
+            "type": "response",
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "status": 200
+          }
+        ]
+      },
+      "reloadRestored": true,
+      "evidence": {
+        "tiles": [
+          {
+            "tile": "swatch-02",
+            "width": 416,
+            "height": 288,
+            "marks": 1,
+            "bytes": 119808,
+            "yellowPixels": 99,
+            "backgroundProbeMatch": true
+          },
+          {
+            "tile": "swatch-03",
+            "width": 448,
+            "height": 288,
+            "marks": 1,
+            "bytes": 129024,
+            "yellowPixels": 98,
+            "backgroundProbeMatch": true
+          },
+          {
+            "tile": "swatch-04",
+            "width": 384,
+            "height": 288,
+            "marks": 1,
+            "bytes": 110592,
+            "yellowPixels": 120,
+            "backgroundProbeMatch": true
+          }
+        ],
+        "markRows": 3
+      },
+      "evidenceTileRequests": [
+        {
+          "path": "/tiles/plain-8/swatch-02",
+          "status": 200,
+          "bytes": 119808
+        },
+        {
+          "path": "/tiles/plain-8/swatch-03",
+          "status": 200,
+          "bytes": 129024
+        },
+        {
+          "path": "/tiles/plain-8/swatch-04",
+          "status": 200,
+          "bytes": 110592
+        }
+      ],
+      "recoveryPostRequests": [],
+      "offlineRefresh": {
+        "phase": "persisted",
+        "keptConfirmed": true,
+        "serverRequests": []
+      },
+      "teacherReview": {
+        "state": "accepted",
+        "revision": 2,
+        "note": "落盘后断响工况：原标记与图版证据一致，通过。"
+      },
+      "recheckRequests": [
+        {
+          "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+          "method": "GET",
+          "status": 200,
+          "bytes": 519,
+          "elapsed": 0
+        }
+      ],
+      "recheckClientMs": 15,
+      "studentDetail": "服务已保存该记录，教师复核状态：教师已通过（版本 revision 2）；教师意见：落盘后断响工况：原标记与图版证据一致，通过。",
+      "countsAfterTeacherReview": 1,
+      "newDraft": {
+        "request": "700ecd8b-0d0d-4daf-9eb8-d6d8351dcb32",
+        "id": "student-demo.700ecd8b-0d0d-4daf-9eb8-d6d8351dcb32",
+        "marks": 3,
+        "receiptId": "student-demo.700ecd8b-0d0d-4daf-9eb8-d6d8351dcb32"
+      },
+      "forkSubmitRequests": [
+        {
+          "path": "/api/submissions",
+          "method": "POST",
+          "status": 200,
+          "bytes": 119,
+          "elapsed": 2
+        }
+      ],
+      "teacherCountAfterFork": 2,
+      "finalRecords": [
+        {
+          "id": "student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+          "state": "accepted",
+          "revision": 2,
+          "marked": 3
+        },
+        {
+          "id": "student-demo.700ecd8b-0d0d-4daf-9eb8-d6d8351dcb32",
+          "state": "submitted",
+          "revision": 1,
+          "marked": 3
+        }
+      ],
+      "netSummary": {
+        "requests": [
+          {
+            "method": "GET",
+            "path": "/",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-02",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "postBytes": 0
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "postBytes": 0
+          },
+          {
+            "method": "POST",
+            "path": "/api/submissions",
+            "postBytes": 256
+          }
+        ],
+        "responses": [
+          {
+            "method": "GET",
+            "path": "/",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/studio.css",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/js/studio.4a5d9445.js",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/roll",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-02",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-03",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/tiles/plain-8/swatch-04",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "status": 200
+          },
+          {
+            "method": "GET",
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "status": 200
+          },
+          {
+            "method": "POST",
+            "path": "/api/submissions",
+            "status": 200
+          }
+        ],
+        "failures": [
+          {
+            "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+            "error": "net::ERR_INTERNET_DISCONNECTED"
+          }
+        ],
+        "pageErrors": []
+      }
+    }
+  ],
+  "comparison": {
+    "faultLocation": {
+      "pre-commit-interrupt": "浏览器拦截中止，请求未到达服务（存储前）",
+      "post-commit-response-lost": "服务处理并落盘返回 200，页面侧响应被切断"
+    },
+    "firstClientPhase": {
+      "a": "unknown",
+      "b": "unknown"
+    },
+    "firstServerRecordCount": {
+      "a": 0,
+      "b": 1
+    },
+    "diskPersisted": {
+      "a": false,
+      "b": true
+    },
+    "reopenPhase": {
+      "a": "missing",
+      "b": "persisted"
+    },
+    "reopenSettleMs": {
+      "a": 47,
+      "b": 43
+    },
+    "clientConfirmMs": {
+      "a": 3,
+      "b": 7
+    },
+    "resendClientMs": {
+      "a": 13,
+      "b": null
+    },
+    "recheckClientMs": {
+      "a": 16,
+      "b": 15
+    },
+    "autoConfirmationRequest": {
+      "a": [
+        {
+          "path": "/api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d",
+          "status": 404,
+          "bytes": 27
+        }
+      ],
+      "b": [
+        {
+          "path": "/api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad",
+          "status": 200,
+          "bytes": 447
+        }
+      ]
+    },
+    "receiptRecoveryPosts": {
+      "a": {
+        "reachingServer": 1,
+        "responseBytes": 119,
+        "requestBodyBytes": 205
+      },
+      "b": {
+        "reachingServer": 0,
+        "responseBytes": 0,
+        "requestBodyBytes": null
+      },
+      "note": "确认回执只用 GET /api/reviews/<id> 小 JSON（404 体 27 字节、200 记录约 0.4KB）；重发只提交标记 JSON（服务请求体上限 32KB），不携带任何图块像素。"
+    },
+    "tileTrafficSeparation": {
+      "bootRestoredTile": {
+        "a": [
+          {
+            "path": "/tiles/plain-8/swatch-03",
+            "status": 200,
+            "bytes": 129024
+          }
+        ],
+        "b": [
+          {
+            "path": "/tiles/plain-8/swatch-04",
+            "status": 200,
+            "bytes": 110592
+          }
+        ]
+      },
+      "tileRequestsInConfirmOrResendActions": {
+        "a": 0,
+        "b": 0
+      },
+      "evidenceTileBytes": {
+        "a": 248832,
+        "b": 359424
+      },
+      "note": "重开后工作台按记忆中的最后图块正常载入一张首屏图；证据查看按需读取被引用图块；确认/重发动作窗口内没有任何 /tiles/ 请求。"
+    },
+    "teacherRecordCounts": {
+      "afterFirstFault": {
+        "a": 0,
+        "b": 1
+      },
+      "afterRecovery": {
+        "a": 1,
+        "b": 1
+      },
+      "afterNewDraft": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    "duplicateSubmissions": {
+      "a": 0,
+      "b": 0
+    },
+    "teacherDecisionPreserved": {
+      "a": true,
+      "b": true
+    },
+    "evidenceTiles": {
+      "a": [
+        "swatch-02",
+        "swatch-03"
+      ],
+      "b": [
+        "swatch-02",
+        "swatch-03",
+        "swatch-04"
+      ]
+    }
+  },
+  "passed": true
+}

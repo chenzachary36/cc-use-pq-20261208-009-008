@@ -1,0 +1,34 @@
+布面质检实训台 · 断连恢复真浏览器验收
+构建 modular 6c24f9a56a85 ｜ Chromium 1194 (141.0.7390.37) headless
+结论：PASS（两种中断工况均按三态恢复，无重复作业）
+
+■ 首次提交在存储前中断（pre-commit-interrupt）
+  首次故障后：客户端状态=unknown，服务记录=0，reviews.json=不存在
+  浏览器失败事件：net::ERR_FAILED
+  重开恢复：台账保留=student-demo.c569ea41-1270-4ff4-8f63-f4978780107d，自动核实状态=missing（服务还未收到 · 可安全重发），重开至状态确定 47ms，客户端确认耗时 3ms
+  重开阶段请求：GET / → 200；GET /studio.css → 200；GET /js/studio.4a5d9445.js → 200；GET /api/roll → 200；GET /api/reviews/student-demo.c569ea41-1270-4ff4-8f63-f4978780107d → 404；GET /tiles/plain-8/swatch-03 → 200；GET /favicon.ico → 204
+  图块证据关联：swatch-02(1标记,119808字节,黄圈99px)、swatch-03(1标记,129024字节,黄圈98px)
+  离线重发：unknown（服务收到 POST 0）；联网确认→missing；同编号重发成功，服务端到达 POST 1 次，重发客户端耗时 13ms
+  教师复核：accepted revision=2，意见“存储前中断工况：原标记范围核对无误，通过。”
+  新建草稿：新编号 student-demo.eecb48cb-7894-44c0-ab52-7faec2891722（与原操作不同，标记 2 处内容相同）；主按钮提交回执 student-demo.eecb48cb-7894-44c0-ab52-7faec2891722
+  教师记录数量：故障后 0 → 复核后 1 → 新草稿后 2；原记录保持 accepted/rev2
+
+■ 记录落盘后响应不可达（post-commit-response-lost）
+  首次故障后：客户端状态=unknown，服务记录=1，reviews.json=已落盘 1 条
+  浏览器失败事件：net::ERR_CONNECTION_FAILED
+  重开恢复：台账保留=student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad，自动核实状态=persisted（服务已持久保存），重开至状态确定 43ms，客户端确认耗时 7ms
+  重开阶段请求：GET / → 200；GET /studio.css → 200；GET /js/studio.4a5d9445.js → 200；GET /api/roll → 200；GET /api/reviews/student-demo.6b3af619-d0e6-49d5-b705-f635dea5fcad → 200；GET /tiles/plain-8/swatch-04 → 200；GET /favicon.ico → 204
+  图块证据关联：swatch-02(1标记,119808字节,黄圈99px)、swatch-03(1标记,129024字节,黄圈98px)、swatch-04(1标记,110592字节,黄圈120px)
+  落盘后断响：重开仅凭 GET 确认，恢复 POST 0 次；离线刷新保留 persisted 警告；联网刷新看到教师结论（确认耗时 15ms）
+  教师复核：accepted revision=2，意见“落盘后断响工况：原标记与图版证据一致，通过。”
+  新建草稿：新编号 student-demo.700ecd8b-0d0d-4daf-9eb8-d6d8351dcb32（与原操作不同，标记 3 处内容相同）；主按钮提交回执 student-demo.700ecd8b-0d0d-4daf-9eb8-d6d8351dcb32
+  教师记录数量：故障后 1 → 复核后 1 → 新草稿后 2；原记录保持 accepted/rev2
+
+■ 工况对比
+  自动确认请求：A 404/27B ｜ B 200/447B
+  恢复回执到达服务的 POST：存储前中断 1（响应 119B，请求体 205B 标记 JSON；另有离线失败 1 次未达服务）｜落盘后断响 0（纯 GET 确认）
+  重开至确定等待 ms：47 vs 43；客户端确认 ms：3 vs 7；A 同编号重发 13ms；教师结论刷新 ms：16 vs 15
+  教师记录数（故障后/恢复后/新草稿后）：A 0/1/2 ｜ B 1/1/2
+  图块证据关联：A swatch-02,swatch-03（248832 字节）｜ B swatch-02,swatch-03,swatch-04（359424 字节）
+  重复作业 0/0；教师结论保留 true/true
+  回执恢复未重传大图：确认/重发动作窗口内 /tiles/ 请求 A=0 B=0；重开首屏正常载入图块 A=1 B=1，证据图块按需单独读取

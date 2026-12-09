@@ -1,0 +1,2669 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-09T01:02:06.181Z",
+  "results": [
+    {
+      "build": {
+        "id": "a011babcffada1ec241028d923babe5241bd702bfffa5ca74b413a74c49743f8",
+        "mode": "inline",
+        "initialGzip": 13551,
+        "allScriptGzip": 14268,
+        "workerGzip": 717,
+        "staticScripts": [
+          "js/studio.50c07cc7.js"
+        ]
+      },
+      "checks": [
+        {
+          "metric": "initialGzip",
+          "value": 13551,
+          "limit": 14000,
+          "passed": true
+        },
+        {
+          "metric": "allScriptGzip",
+          "value": 14268,
+          "limit": 16000,
+          "passed": true
+        }
+      ],
+      "scenarios": [
+        {
+          "work": {
+            "name": "manual-mobile",
+            "actions": [
+              "inspect",
+              "submit"
+            ],
+            "version": "twill",
+            "count": 8,
+            "tile": 2,
+            "latency": 65,
+            "throughput": 2200,
+            "cpu": 3,
+            "width": 390,
+            "height": 740,
+            "tileDelay": 0,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "homeMs": {
+              "count": 1,
+              "minimum": 774.5,
+              "median": 774.5,
+              "p90": 774.5,
+              "maximum": 774.5
+            },
+            "homeBytes": {
+              "count": 1,
+              "minimum": 128100,
+              "median": 128100,
+              "p90": 128100,
+              "maximum": 128100
+            },
+            "inspectMs": {
+              "count": 1,
+              "minimum": 674,
+              "median": 674,
+              "p90": 674,
+              "maximum": 674
+            },
+            "inspectBytes": {
+              "count": 1,
+              "minimum": 120108,
+              "median": 120108,
+              "p90": 120108,
+              "maximum": 120108
+            },
+            "submitMs": {
+              "count": 1,
+              "minimum": 165.39999999850988,
+              "median": 165.39999999850988,
+              "p90": 165.39999999850988,
+              "maximum": 165.39999999850988
+            },
+            "submitBytes": {
+              "count": 1,
+              "minimum": 419,
+              "median": 419,
+              "p90": 419,
+              "maximum": 419
+            },
+            "blocking": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "workerBytes": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            }
+          },
+          "gates": [
+            {
+              "metric": "homeMs",
+              "value": 774.5,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "homeBytes",
+              "value": 128100,
+              "limit": 205000,
+              "passed": true
+            },
+            {
+              "metric": "inspectMs",
+              "value": 674,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "submitMs",
+              "value": 165.39999999850988,
+              "limit": 4000,
+              "passed": true
+            },
+            {
+              "metric": "blocking",
+              "value": 0,
+              "limit": 600,
+              "passed": true
+            },
+            {
+              "metric": "workerBytes",
+              "value": 0,
+              "limit": 9000,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "work": {
+            "name": "assisted-review",
+            "actions": [
+              "inspect",
+              "analyze",
+              "submit",
+              "review"
+            ],
+            "version": "plain",
+            "count": 16,
+            "tile": 2,
+            "latency": 20,
+            "throughput": 20000,
+            "cpu": 1,
+            "width": 1000,
+            "height": 800,
+            "tileDelay": 0,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "homeMs": {
+              "count": 1,
+              "minimum": 162.39999999850988,
+              "median": 162.39999999850988,
+              "p90": 162.39999999850988,
+              "maximum": 162.39999999850988
+            },
+            "homeBytes": {
+              "count": 1,
+              "minimum": 128452,
+              "median": 128452,
+              "p90": 128452,
+              "maximum": 128452
+            },
+            "inspectMs": {
+              "count": 1,
+              "minimum": 226.5,
+              "median": 226.5,
+              "p90": 226.5,
+              "maximum": 226.5
+            },
+            "inspectBytes": {
+              "count": 1,
+              "minimum": 120108,
+              "median": 120108,
+              "p90": 120108,
+              "maximum": 120108
+            },
+            "analysisMs": {
+              "count": 1,
+              "minimum": 95.39999999850988,
+              "median": 95.39999999850988,
+              "p90": 95.39999999850988,
+              "maximum": 95.39999999850988
+            },
+            "analysisBytes": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "submitMs": {
+              "count": 1,
+              "minimum": 117.10000000149012,
+              "median": 117.10000000149012,
+              "p90": 117.10000000149012,
+              "maximum": 117.10000000149012
+            },
+            "submitBytes": {
+              "count": 1,
+              "minimum": 420,
+              "median": 420,
+              "p90": 420,
+              "maximum": 420
+            },
+            "teacherMs": {
+              "count": 1,
+              "minimum": 451.8999999985099,
+              "median": 451.8999999985099,
+              "p90": 451.8999999985099,
+              "maximum": 451.8999999985099
+            },
+            "teacherBytes": {
+              "count": 1,
+              "minimum": 122065,
+              "median": 122065,
+              "p90": 122065,
+              "maximum": 122065
+            },
+            "blocking": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "workerBytes": {
+              "count": 1,
+              "minimum": 717,
+              "median": 717,
+              "p90": 717,
+              "maximum": 717
+            }
+          },
+          "gates": [
+            {
+              "metric": "homeMs",
+              "value": 162.39999999850988,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "homeBytes",
+              "value": 128452,
+              "limit": 205000,
+              "passed": true
+            },
+            {
+              "metric": "inspectMs",
+              "value": 226.5,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "analysisMs",
+              "value": 95.39999999850988,
+              "limit": 3000,
+              "passed": true
+            },
+            {
+              "metric": "submitMs",
+              "value": 117.10000000149012,
+              "limit": 4000,
+              "passed": true
+            },
+            {
+              "metric": "teacherMs",
+              "value": 451.8999999985099,
+              "limit": 7000,
+              "passed": true
+            },
+            {
+              "metric": "blocking",
+              "value": 0,
+              "limit": 600,
+              "passed": true
+            },
+            {
+              "metric": "workerBytes",
+              "value": 717,
+              "limit": 9000,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "work": {
+            "name": "clean-check",
+            "actions": [
+              "inspect",
+              "analyze"
+            ],
+            "version": "dense",
+            "count": 8,
+            "tile": 1,
+            "latency": 20,
+            "throughput": 20000,
+            "cpu": 1,
+            "width": 1000,
+            "height": 800,
+            "tileDelay": 90,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "homeMs": {
+              "count": 1,
+              "minimum": 245.89999999850988,
+              "median": 245.89999999850988,
+              "p90": 245.89999999850988,
+              "maximum": 245.89999999850988
+            },
+            "homeBytes": {
+              "count": 1,
+              "minimum": 140388,
+              "median": 140388,
+              "p90": 140388,
+              "maximum": 140388
+            },
+            "inspectMs": {
+              "count": 1,
+              "minimum": 287.6000000014901,
+              "median": 287.6000000014901,
+              "p90": 287.6000000014901,
+              "maximum": 287.6000000014901
+            },
+            "inspectBytes": {
+              "count": 1,
+              "minimum": 123180,
+              "median": 123180,
+              "p90": 123180,
+              "maximum": 123180
+            },
+            "analysisMs": {
+              "count": 1,
+              "minimum": 101.40000000596046,
+              "median": 101.40000000596046,
+              "p90": 101.40000000596046,
+              "maximum": 101.40000000596046
+            },
+            "analysisBytes": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "blocking": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "workerBytes": {
+              "count": 1,
+              "minimum": 717,
+              "median": 717,
+              "p90": 717,
+              "maximum": 717
+            }
+          },
+          "gates": [
+            {
+              "metric": "homeMs",
+              "value": 245.89999999850988,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "homeBytes",
+              "value": 140388,
+              "limit": 205000,
+              "passed": true
+            },
+            {
+              "metric": "inspectMs",
+              "value": 287.6000000014901,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "analysisMs",
+              "value": 101.40000000596046,
+              "limit": 3000,
+              "passed": true
+            },
+            {
+              "metric": "blocking",
+              "value": 0,
+              "limit": 600,
+              "passed": true
+            },
+            {
+              "metric": "workerBytes",
+              "value": 717,
+              "limit": 9000,
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "budgets": {
+        "initialGzip": 14000,
+        "allScriptGzip": 16000,
+        "homeMs": 5000,
+        "homeBytes": 205000,
+        "inspectMs": 5000,
+        "analysisMs": 3000,
+        "submitMs": 4000,
+        "teacherMs": 7000,
+        "blocking": 600,
+        "workerBytes": 9000
+      },
+      "passed": true
+    },
+    {
+      "build": {
+        "id": "6c24f9a56a85a15f97058ed3258e72c03147fb15ce93c5aa7a3b375e36bb66c3",
+        "mode": "modular",
+        "initialGzip": 11619,
+        "allScriptGzip": 15252,
+        "workerGzip": 717,
+        "staticScripts": [
+          "js/studio.4a5d9445.js"
+        ]
+      },
+      "checks": [
+        {
+          "metric": "initialGzip",
+          "value": 11619,
+          "limit": 14000,
+          "passed": true
+        },
+        {
+          "metric": "allScriptGzip",
+          "value": 15252,
+          "limit": 16000,
+          "passed": true
+        }
+      ],
+      "scenarios": [
+        {
+          "work": {
+            "name": "manual-mobile",
+            "actions": [
+              "inspect",
+              "submit"
+            ],
+            "version": "twill",
+            "count": 8,
+            "tile": 2,
+            "latency": 65,
+            "throughput": 2200,
+            "cpu": 3,
+            "width": 390,
+            "height": 740,
+            "tileDelay": 0,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "homeMs": {
+              "count": 1,
+              "minimum": 764.7000000029802,
+              "median": 764.7000000029802,
+              "p90": 764.7000000029802,
+              "maximum": 764.7000000029802
+            },
+            "homeBytes": {
+              "count": 1,
+              "minimum": 126168,
+              "median": 126168,
+              "p90": 126168,
+              "maximum": 126168
+            },
+            "inspectMs": {
+              "count": 1,
+              "minimum": 645.6999999955297,
+              "median": 645.6999999955297,
+              "p90": 645.6999999955297,
+              "maximum": 645.6999999955297
+            },
+            "inspectBytes": {
+              "count": 1,
+              "minimum": 120108,
+              "median": 120108,
+              "p90": 120108,
+              "maximum": 120108
+            },
+            "submitMs": {
+              "count": 1,
+              "minimum": 165,
+              "median": 165,
+              "p90": 165,
+              "maximum": 165
+            },
+            "submitBytes": {
+              "count": 1,
+              "minimum": 419,
+              "median": 419,
+              "p90": 419,
+              "maximum": 419
+            },
+            "blocking": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "workerBytes": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            }
+          },
+          "gates": [
+            {
+              "metric": "homeMs",
+              "value": 764.7000000029802,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "homeBytes",
+              "value": 126168,
+              "limit": 205000,
+              "passed": true
+            },
+            {
+              "metric": "inspectMs",
+              "value": 645.6999999955297,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "submitMs",
+              "value": 165,
+              "limit": 4000,
+              "passed": true
+            },
+            {
+              "metric": "blocking",
+              "value": 0,
+              "limit": 600,
+              "passed": true
+            },
+            {
+              "metric": "workerBytes",
+              "value": 0,
+              "limit": 9000,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "work": {
+            "name": "assisted-review",
+            "actions": [
+              "inspect",
+              "analyze",
+              "submit",
+              "review"
+            ],
+            "version": "plain",
+            "count": 16,
+            "tile": 2,
+            "latency": 20,
+            "throughput": 20000,
+            "cpu": 1,
+            "width": 1000,
+            "height": 800,
+            "tileDelay": 0,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "homeMs": {
+              "count": 1,
+              "minimum": 163.10000000149012,
+              "median": 163.10000000149012,
+              "p90": 163.10000000149012,
+              "maximum": 163.10000000149012
+            },
+            "homeBytes": {
+              "count": 1,
+              "minimum": 126520,
+              "median": 126520,
+              "p90": 126520,
+              "maximum": 126520
+            },
+            "inspectMs": {
+              "count": 1,
+              "minimum": 206.10000000149012,
+              "median": 206.10000000149012,
+              "p90": 206.10000000149012,
+              "maximum": 206.10000000149012
+            },
+            "inspectBytes": {
+              "count": 1,
+              "minimum": 120108,
+              "median": 120108,
+              "p90": 120108,
+              "maximum": 120108
+            },
+            "analysisMs": {
+              "count": 1,
+              "minimum": 116.19999999552965,
+              "median": 116.19999999552965,
+              "p90": 116.19999999552965,
+              "maximum": 116.19999999552965
+            },
+            "analysisBytes": {
+              "count": 1,
+              "minimum": 1627,
+              "median": 1627,
+              "p90": 1627,
+              "maximum": 1627
+            },
+            "submitMs": {
+              "count": 1,
+              "minimum": 118.89999999850988,
+              "median": 118.89999999850988,
+              "p90": 118.89999999850988,
+              "maximum": 118.89999999850988
+            },
+            "submitBytes": {
+              "count": 1,
+              "minimum": 420,
+              "median": 420,
+              "p90": 420,
+              "maximum": 420
+            },
+            "teacherMs": {
+              "count": 1,
+              "minimum": 466.29999999701977,
+              "median": 466.29999999701977,
+              "p90": 466.29999999701977,
+              "maximum": 466.29999999701977
+            },
+            "teacherBytes": {
+              "count": 1,
+              "minimum": 123954,
+              "median": 123954,
+              "p90": 123954,
+              "maximum": 123954
+            },
+            "blocking": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "workerBytes": {
+              "count": 1,
+              "minimum": 717,
+              "median": 717,
+              "p90": 717,
+              "maximum": 717
+            }
+          },
+          "gates": [
+            {
+              "metric": "homeMs",
+              "value": 163.10000000149012,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "homeBytes",
+              "value": 126520,
+              "limit": 205000,
+              "passed": true
+            },
+            {
+              "metric": "inspectMs",
+              "value": 206.10000000149012,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "analysisMs",
+              "value": 116.19999999552965,
+              "limit": 3000,
+              "passed": true
+            },
+            {
+              "metric": "submitMs",
+              "value": 118.89999999850988,
+              "limit": 4000,
+              "passed": true
+            },
+            {
+              "metric": "teacherMs",
+              "value": 466.29999999701977,
+              "limit": 7000,
+              "passed": true
+            },
+            {
+              "metric": "blocking",
+              "value": 0,
+              "limit": 600,
+              "passed": true
+            },
+            {
+              "metric": "workerBytes",
+              "value": 717,
+              "limit": 9000,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "work": {
+            "name": "clean-check",
+            "actions": [
+              "inspect",
+              "analyze"
+            ],
+            "version": "dense",
+            "count": 8,
+            "tile": 1,
+            "latency": 20,
+            "throughput": 20000,
+            "cpu": 1,
+            "width": 1000,
+            "height": 800,
+            "tileDelay": 90,
+            "samples": 1
+          },
+          "browser": "141.0.7390.37",
+          "metrics": {
+            "homeMs": {
+              "count": 1,
+              "minimum": 243.19999999552965,
+              "median": 243.19999999552965,
+              "p90": 243.19999999552965,
+              "maximum": 243.19999999552965
+            },
+            "homeBytes": {
+              "count": 1,
+              "minimum": 138456,
+              "median": 138456,
+              "p90": 138456,
+              "maximum": 138456
+            },
+            "inspectMs": {
+              "count": 1,
+              "minimum": 300.40000000596046,
+              "median": 300.40000000596046,
+              "p90": 300.40000000596046,
+              "maximum": 300.40000000596046
+            },
+            "inspectBytes": {
+              "count": 1,
+              "minimum": 123180,
+              "median": 123180,
+              "p90": 123180,
+              "maximum": 123180
+            },
+            "analysisMs": {
+              "count": 1,
+              "minimum": 136.40000000596046,
+              "median": 136.40000000596046,
+              "p90": 136.40000000596046,
+              "maximum": 136.40000000596046
+            },
+            "analysisBytes": {
+              "count": 1,
+              "minimum": 1627,
+              "median": 1627,
+              "p90": 1627,
+              "maximum": 1627
+            },
+            "blocking": {
+              "count": 1,
+              "minimum": 0,
+              "median": 0,
+              "p90": 0,
+              "maximum": 0
+            },
+            "workerBytes": {
+              "count": 1,
+              "minimum": 717,
+              "median": 717,
+              "p90": 717,
+              "maximum": 717
+            }
+          },
+          "gates": [
+            {
+              "metric": "homeMs",
+              "value": 243.19999999552965,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "homeBytes",
+              "value": 138456,
+              "limit": 205000,
+              "passed": true
+            },
+            {
+              "metric": "inspectMs",
+              "value": 300.40000000596046,
+              "limit": 5000,
+              "passed": true
+            },
+            {
+              "metric": "analysisMs",
+              "value": 136.40000000596046,
+              "limit": 3000,
+              "passed": true
+            },
+            {
+              "metric": "blocking",
+              "value": 0,
+              "limit": 600,
+              "passed": true
+            },
+            {
+              "metric": "workerBytes",
+              "value": 717,
+              "limit": 9000,
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "budgets": {
+        "initialGzip": 14000,
+        "allScriptGzip": 16000,
+        "homeMs": 5000,
+        "homeBytes": 205000,
+        "inspectMs": 5000,
+        "analysisMs": 3000,
+        "submitMs": 4000,
+        "teacherMs": 7000,
+        "blocking": 600,
+        "workerBytes": 9000
+      },
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "manifest": {
+        "schema": 1,
+        "mode": "inline",
+        "shell": "js/studio.50c07cc7.js",
+        "worker": "js/analyzer-worker.14d54ea0.js",
+        "features": {
+          "analysis": "js/studio.50c07cc7.js",
+          "review": "js/studio.50c07cc7.js"
+        },
+        "assets": {
+          "js/analyzer-worker.14d54ea0.js": {
+            "bytes": 1529,
+            "gzip": 717,
+            "sha": "1df1fcea74a3e38f803126cccc7ca931e9111dcbe45c7f125afd72ee26e5d315",
+            "sources": [
+              "workbench/tools/analyzer-worker.js",
+              "workbench/tools/histogram.js"
+            ],
+            "imports": [],
+            "dynamic": []
+          },
+          "js/studio.50c07cc7.js": {
+            "bytes": 45724,
+            "gzip": 13551,
+            "sha": "2b8cda2be25e03401b90c8dcae90e9ca9d45717ca3aab17997dbc963373775ec",
+            "sources": [
+              "workbench/ledger.js",
+              "workbench/recovery.js",
+              "workbench/studio.js",
+              "workbench/tools/analysis.js",
+              "workbench/tools/reviewer.js",
+              "workbench/view.js"
+            ],
+            "imports": [],
+            "dynamic": []
+          },
+          "studio.css": {
+            "bytes": 4367,
+            "gzip": 1430,
+            "sha": "aa9f1d210ad7fdb62f4dd100024591b9a274c5c95b81d5bf9fdd1e1692a580d2",
+            "sources": [],
+            "imports": [],
+            "dynamic": []
+          }
+        },
+        "id": "a011babcffada1ec241028d923babe5241bd702bfffa5ca74b413a74c49743f8"
+      },
+      "samples": [
+        {
+          "build": "a011babcffada1ec241028d923babe5241bd702bfffa5ca74b413a74c49743f8",
+          "mode": "inline",
+          "workload": "manual-mobile",
+          "sequence": 1,
+          "browser": "141.0.7390.37",
+          "observed": {
+            "roll": "twill-8",
+            "inspect": {
+              "tile": "swatch-02",
+              "center": 156
+            },
+            "mark": {
+              "tile": "swatch-02",
+              "kind": "break",
+              "x": 43,
+              "y": 39
+            }
+          },
+          "timeline": {
+            "resources": [
+              {
+                "name": "studio.css",
+                "at": 79.29999999701977,
+                "step": "home",
+                "worker": false,
+                "elapsed": 87.29999999701977,
+                "rawElapsed": 87.29999999701977,
+                "bytes": 1730,
+                "decoded": 4367,
+                "encoded": 1430,
+                "initiator": "link"
+              },
+              {
+                "name": "js/studio.50c07cc7.js",
+                "at": 79.39999999850988,
+                "step": "home",
+                "worker": false,
+                "elapsed": 135.60000000149012,
+                "rawElapsed": 135.60000000149012,
+                "bytes": 13851,
+                "decoded": 45724,
+                "encoded": 13551,
+                "initiator": "script"
+              },
+              {
+                "name": "api/roll",
+                "at": 221.69999999552965,
+                "step": "home",
+                "worker": false,
+                "elapsed": 71.10000000149012,
+                "rawElapsed": 71.10000000149012,
+                "bytes": 701,
+                "decoded": 401,
+                "encoded": 401,
+                "initiator": "fetch"
+              },
+              {
+                "name": "favicon.ico",
+                "at": 252.59999999403954,
+                "step": "home",
+                "worker": false,
+                "elapsed": 0.6000000014901161,
+                "rawElapsed": 0.6000000014901161,
+                "bytes": 0,
+                "decoded": 0,
+                "encoded": 0,
+                "initiator": "other"
+              },
+              {
+                "name": "tiles/twill-8/swatch-01",
+                "at": 296.5,
+                "step": "home",
+                "worker": false,
+                "elapsed": 469.69999999552965,
+                "rawElapsed": 469.69999999552965,
+                "bytes": 110892,
+                "decoded": 110592,
+                "encoded": 110592,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/twill-8/swatch-02",
+                "at": 849,
+                "step": "inspect",
+                "worker": false,
+                "elapsed": 506.69999999552965,
+                "rawElapsed": 506.69999999552965,
+                "bytes": 120108,
+                "decoded": 119808,
+                "encoded": 119808,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/submissions",
+                "at": 1519.1999999955297,
+                "step": "submit",
+                "worker": false,
+                "elapsed": 81.70000000298023,
+                "rawElapsed": 81.70000000298023,
+                "bytes": 419,
+                "decoded": 119,
+                "encoded": 119,
+                "initiator": "fetch"
+              }
+            ],
+            "tasks": [],
+            "marks": [
+              {
+                "name": "tile-begin",
+                "at": 295.79999999701977
+              },
+              {
+                "name": "tile-end",
+                "at": 774.3999999985099
+              },
+              {
+                "name": "studio-ready",
+                "at": 774.5
+              },
+              {
+                "name": "tile-begin",
+                "at": 848.3999999985099
+              },
+              {
+                "name": "tile-end",
+                "at": 1358.8999999985099
+              },
+              {
+                "name": "submit-begin",
+                "at": 1515.3999999985099
+              },
+              {
+                "name": "submit-end",
+                "at": 1604.0999999940395
+              }
+            ],
+            "navigation": 926,
+            "segments": [
+              {
+                "step": "home",
+                "begin": 0,
+                "end": 774.5,
+                "elapsed": 774.5
+              },
+              {
+                "step": "inspect",
+                "begin": 802.7999999970198,
+                "end": 1476.7999999970198,
+                "elapsed": 674
+              },
+              {
+                "step": "submit",
+                "begin": 1477.5,
+                "end": 1642.8999999985099,
+                "elapsed": 165.39999999850988
+              }
+            ]
+          },
+          "http": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 626,
+              "elapsed": 1.082416999999964
+            },
+            {
+              "path": "/studio.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1430,
+              "elapsed": 0.3938339999999698
+            },
+            {
+              "path": "/js/studio.50c07cc7.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 13551,
+              "elapsed": 0.15237500000000637
+            },
+            {
+              "path": "/api/roll",
+              "method": "GET",
+              "status": 200,
+              "bytes": 401,
+              "elapsed": 0.19174999999995634
+            },
+            {
+              "path": "/tiles/twill-8/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 110592,
+              "elapsed": 3.785415999999941
+            },
+            {
+              "path": "/tiles/twill-8/swatch-02",
+              "method": "GET",
+              "status": 200,
+              "bytes": 119808,
+              "elapsed": 7.164250000000038
+            },
+            {
+              "path": "/api/submissions",
+              "method": "POST",
+              "status": 200,
+              "bytes": 119,
+              "elapsed": 6.499041000000034
+            }
+          ],
+          "workerBytes": 0
+        },
+        {
+          "build": "a011babcffada1ec241028d923babe5241bd702bfffa5ca74b413a74c49743f8",
+          "mode": "inline",
+          "workload": "assisted-review",
+          "sequence": 1,
+          "browser": "141.0.7390.37",
+          "observed": {
+            "roll": "plain-16",
+            "inspect": {
+              "tile": "swatch-02",
+              "center": 105
+            },
+            "flagged": 469,
+            "mark": {
+              "tile": "swatch-02",
+              "kind": "break",
+              "x": 36,
+              "y": 31
+            },
+            "review": "accepted"
+          },
+          "timeline": {
+            "resources": [
+              {
+                "name": "studio.css",
+                "at": 27.100000001490116,
+                "step": "home",
+                "worker": false,
+                "elapsed": 26.799999997019768,
+                "rawElapsed": 26.799999997019768,
+                "bytes": 1730,
+                "decoded": 4367,
+                "encoded": 1430,
+                "initiator": "link"
+              },
+              {
+                "name": "js/studio.50c07cc7.js",
+                "at": 27.100000001490116,
+                "step": "home",
+                "worker": false,
+                "elapsed": 33.19999999552965,
+                "rawElapsed": 33.19999999552965,
+                "bytes": 13851,
+                "decoded": 45724,
+                "encoded": 13551,
+                "initiator": "script"
+              },
+              {
+                "name": "api/roll",
+                "at": 62.899999998509884,
+                "step": "home",
+                "worker": false,
+                "elapsed": 25.700000002980232,
+                "rawElapsed": 25.700000002980232,
+                "bytes": 1054,
+                "decoded": 754,
+                "encoded": 754,
+                "initiator": "fetch"
+              },
+              {
+                "name": "favicon.ico",
+                "at": 72.39999999850988,
+                "step": "home",
+                "worker": false,
+                "elapsed": 0.5,
+                "rawElapsed": 0.5,
+                "bytes": 0,
+                "decoded": 0,
+                "encoded": 0,
+                "initiator": "other"
+              },
+              {
+                "name": "tiles/plain-16/swatch-01",
+                "at": 89.39999999850988,
+                "step": "home",
+                "worker": false,
+                "elapsed": 69.79999999701977,
+                "rawElapsed": 69.79999999701977,
+                "bytes": 110892,
+                "decoded": 110592,
+                "encoded": 110592,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/plain-16/swatch-02",
+                "at": 214.39999999850988,
+                "step": "inspect",
+                "worker": false,
+                "elapsed": 72.29999999701977,
+                "rawElapsed": 72.29999999701977,
+                "bytes": 120108,
+                "decoded": 119808,
+                "encoded": 119808,
+                "initiator": "fetch"
+              },
+              {
+                "name": "js/analyzer-worker.14d54ea0.js",
+                "at": 452.6000000014901,
+                "step": "analysis",
+                "worker": true,
+                "elapsed": null,
+                "rawElapsed": -2.7000000029802322,
+                "bytes": 1017,
+                "decoded": 1529,
+                "encoded": 717,
+                "initiator": "other"
+              },
+              {
+                "name": "api/submissions",
+                "at": 550.1000000014901,
+                "step": "submit",
+                "worker": false,
+                "elapsed": 28.399999998509884,
+                "rawElapsed": 28.399999998509884,
+                "bytes": 420,
+                "decoded": 120,
+                "encoded": 120,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/reviews",
+                "at": 661.6999999955297,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 31.30000000447035,
+                "rawElapsed": 31.30000000447035,
+                "bytes": 447,
+                "decoded": 147,
+                "encoded": 147,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/reviews/student-demo.6e1b60b5-978f-498a-bfec-31c22b3f4c03",
+                "at": 765.8999999985099,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 30.200000002980232,
+                "rawElapsed": 30.200000002980232,
+                "bytes": 645,
+                "decoded": 345,
+                "encoded": 345,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/plain-16/swatch-02",
+                "at": 848.6000000014901,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 76.89999999850988,
+                "rawElapsed": 76.89999999850988,
+                "bytes": 120108,
+                "decoded": 119808,
+                "encoded": 119808,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/reviews/student-demo.6e1b60b5-978f-498a-bfec-31c22b3f4c03",
+                "at": 979.1000000014901,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 28.69999999552965,
+                "rawElapsed": 28.69999999552965,
+                "bytes": 419,
+                "decoded": 119,
+                "encoded": 119,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/reviews",
+                "at": 1008.5,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 25.799999997019768,
+                "rawElapsed": 25.799999997019768,
+                "bytes": 446,
+                "decoded": 146,
+                "encoded": 146,
+                "initiator": "fetch"
+              }
+            ],
+            "tasks": [],
+            "marks": [
+              {
+                "name": "tile-begin",
+                "at": 89.19999999552965
+              },
+              {
+                "name": "tile-end",
+                "at": 162.29999999701977
+              },
+              {
+                "name": "studio-ready",
+                "at": 162.39999999850988
+              },
+              {
+                "name": "tile-begin",
+                "at": 214.19999999552965
+              },
+              {
+                "name": "tile-end",
+                "at": 288.1000000014901
+              },
+              {
+                "name": "analysis-begin",
+                "at": 444.8999999985099
+              },
+              {
+                "name": "analysis-compute-start",
+                "at": 445.3999999985099
+              },
+              {
+                "name": "analysis-compute-end",
+                "at": 466.19999999552965
+              },
+              {
+                "name": "submit-begin",
+                "at": 548.2999999970198
+              },
+              {
+                "name": "submit-end",
+                "at": 580.1000000014901
+              },
+              {
+                "name": "review-begin",
+                "at": 661
+              }
+            ],
+            "navigation": 925,
+            "segments": [
+              {
+                "step": "home",
+                "begin": 0,
+                "end": 162.39999999850988,
+                "elapsed": 162.39999999850988
+              },
+              {
+                "step": "inspect",
+                "begin": 186.69999999552965,
+                "end": 413.19999999552965,
+                "elapsed": 226.5
+              },
+              {
+                "step": "analysis",
+                "begin": 413.79999999701977,
+                "end": 509.19999999552965,
+                "elapsed": 95.39999999850988
+              },
+              {
+                "step": "submit",
+                "begin": 509.69999999552965,
+                "end": 626.7999999970198,
+                "elapsed": 117.10000000149012
+              },
+              {
+                "step": "teacher",
+                "begin": 627.2999999970198,
+                "end": 1079.1999999955297,
+                "elapsed": 451.8999999985099
+              }
+            ]
+          },
+          "http": [
+            {
+              "path": "/review",
+              "method": "GET",
+              "status": 200,
+              "bytes": 625,
+              "elapsed": 0.10333300000002055
+            },
+            {
+              "path": "/studio.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1430,
+              "elapsed": 0.10508400000026086
+            },
+            {
+              "path": "/js/studio.50c07cc7.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 13551,
+              "elapsed": 0.16766699999971024
+            },
+            {
+              "path": "/api/roll",
+              "method": "GET",
+              "status": 200,
+              "bytes": 754,
+              "elapsed": 0.14429199999995035
+            },
+            {
+              "path": "/tiles/plain-16/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 110592,
+              "elapsed": 0.6102080000000569
+            },
+            {
+              "path": "/tiles/plain-16/swatch-02",
+              "method": "GET",
+              "status": 200,
+              "bytes": 119808,
+              "elapsed": 1.064749999999549
+            },
+            {
+              "path": "/js/analyzer-worker.14d54ea0.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 717,
+              "elapsed": 0.17475000000013097
+            },
+            {
+              "path": "/api/submissions",
+              "method": "POST",
+              "status": 200,
+              "bytes": 120,
+              "elapsed": 1.4576250000000073
+            },
+            {
+              "path": "/api/reviews",
+              "method": "GET",
+              "status": 200,
+              "bytes": 147,
+              "elapsed": 0.3085000000000946
+            },
+            {
+              "path": "/api/reviews/student-demo.6e1b60b5-978f-498a-bfec-31c22b3f4c03",
+              "method": "GET",
+              "status": 200,
+              "bytes": 345,
+              "elapsed": 0.22549999999955617
+            },
+            {
+              "path": "/tiles/plain-16/swatch-02",
+              "method": "GET",
+              "status": 200,
+              "bytes": 119808,
+              "elapsed": 0.2660829999995258
+            },
+            {
+              "path": "/api/reviews/student-demo.6e1b60b5-978f-498a-bfec-31c22b3f4c03",
+              "method": "POST",
+              "status": 200,
+              "bytes": 119,
+              "elapsed": 1.6342500000000655
+            },
+            {
+              "path": "/api/reviews",
+              "method": "GET",
+              "status": 200,
+              "bytes": 146,
+              "elapsed": 0.24466600000050676
+            }
+          ],
+          "workerBytes": 717
+        },
+        {
+          "build": "a011babcffada1ec241028d923babe5241bd702bfffa5ca74b413a74c49743f8",
+          "mode": "inline",
+          "workload": "clean-check",
+          "sequence": 1,
+          "browser": "141.0.7390.37",
+          "observed": {
+            "roll": "dense-8",
+            "inspect": {
+              "tile": "swatch-01",
+              "center": 163
+            },
+            "flagged": 0
+          },
+          "timeline": {
+            "resources": [
+              {
+                "name": "studio.css",
+                "at": 28.399999998509884,
+                "step": "home",
+                "worker": false,
+                "elapsed": 29.799999997019768,
+                "rawElapsed": 29.799999997019768,
+                "bytes": 1730,
+                "decoded": 4367,
+                "encoded": 1430,
+                "initiator": "link"
+              },
+              {
+                "name": "js/studio.50c07cc7.js",
+                "at": 28.600000001490116,
+                "step": "home",
+                "worker": false,
+                "elapsed": 35.899999998509884,
+                "rawElapsed": 35.899999998509884,
+                "bytes": 13851,
+                "decoded": 45724,
+                "encoded": 13551,
+                "initiator": "script"
+              },
+              {
+                "name": "api/roll",
+                "at": 67.29999999701977,
+                "step": "home",
+                "worker": false,
+                "elapsed": 29.899999998509884,
+                "rawElapsed": 29.899999998509884,
+                "bytes": 701,
+                "decoded": 401,
+                "encoded": 401,
+                "initiator": "fetch"
+              },
+              {
+                "name": "favicon.ico",
+                "at": 78.79999999701977,
+                "step": "home",
+                "worker": false,
+                "elapsed": 0.8000000044703484,
+                "rawElapsed": 0.8000000044703484,
+                "bytes": 0,
+                "decoded": 0,
+                "encoded": 0,
+                "initiator": "other"
+              },
+              {
+                "name": "tiles/dense-8/swatch-01",
+                "at": 98,
+                "step": "home",
+                "worker": false,
+                "elapsed": 144,
+                "rawElapsed": 144,
+                "bytes": 123180,
+                "decoded": 122880,
+                "encoded": 122880,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/dense-8/swatch-01",
+                "at": 285,
+                "step": "inspect",
+                "worker": false,
+                "elapsed": 151.19999999552965,
+                "rawElapsed": 151.19999999552965,
+                "bytes": 123180,
+                "decoded": 122880,
+                "encoded": 122880,
+                "initiator": "fetch"
+              },
+              {
+                "name": "js/analyzer-worker.14d54ea0.js",
+                "at": 592.1000000014901,
+                "step": "analysis",
+                "worker": true,
+                "elapsed": null,
+                "rawElapsed": -2.7000000029802322,
+                "bytes": 1017,
+                "decoded": 1529,
+                "encoded": 717,
+                "initiator": "other"
+              }
+            ],
+            "tasks": [],
+            "marks": [
+              {
+                "name": "tile-begin",
+                "at": 97.79999999701977
+              },
+              {
+                "name": "tile-end",
+                "at": 245.89999999850988
+              },
+              {
+                "name": "studio-ready",
+                "at": 245.89999999850988
+              },
+              {
+                "name": "tile-begin",
+                "at": 284.79999999701977
+              },
+              {
+                "name": "tile-end",
+                "at": 438
+              },
+              {
+                "name": "analysis-begin",
+                "at": 585.1999999955297
+              },
+              {
+                "name": "analysis-compute-start",
+                "at": 585.6999999955297
+              },
+              {
+                "name": "analysis-compute-end",
+                "at": 604
+              }
+            ],
+            "navigation": 926,
+            "segments": [
+              {
+                "step": "home",
+                "begin": 0,
+                "end": 245.89999999850988,
+                "elapsed": 245.89999999850988
+              },
+              {
+                "step": "inspect",
+                "begin": 259.19999999552965,
+                "end": 546.7999999970198,
+                "elapsed": 287.6000000014901
+              },
+              {
+                "step": "analysis",
+                "begin": 547.1999999955297,
+                "end": 648.6000000014901,
+                "elapsed": 101.40000000596046
+              }
+            ]
+          },
+          "http": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 626,
+              "elapsed": 0.11745799999971496
+            },
+            {
+              "path": "/studio.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1430,
+              "elapsed": 0.11495800000011513
+            },
+            {
+              "path": "/js/studio.50c07cc7.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 13551,
+              "elapsed": 0.06612500000028376
+            },
+            {
+              "path": "/api/roll",
+              "method": "GET",
+              "status": 200,
+              "bytes": 401,
+              "elapsed": 0.13187500000003638
+            },
+            {
+              "path": "/tiles/dense-8/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 122880,
+              "elapsed": 90.78691700000036
+            },
+            {
+              "path": "/tiles/dense-8/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 122880,
+              "elapsed": 95.25383299999976
+            },
+            {
+              "path": "/js/analyzer-worker.14d54ea0.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 717,
+              "elapsed": 0.1770409999999174
+            }
+          ],
+          "workerBytes": 717
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "mode": "modular",
+        "shell": "js/studio.4a5d9445.js",
+        "worker": "js/analyzer-worker.14d54ea0.js",
+        "features": {
+          "analysis": "js/analysis.fb6e90b1.js",
+          "review": "js/reviewer.3e8b1b18.js"
+        },
+        "assets": {
+          "js/analysis.fb6e90b1.js": {
+            "bytes": 3031,
+            "gzip": 1327,
+            "sha": "4bc360365cbf6cf14cf3e1e127a5f001cc443a1e5e117c11f7169305e0d5176d",
+            "sources": [
+              "workbench/tools/analysis.js"
+            ],
+            "imports": [
+              "js/studio.4a5d9445.js"
+            ],
+            "dynamic": []
+          },
+          "js/analyzer-worker.14d54ea0.js": {
+            "bytes": 1529,
+            "gzip": 717,
+            "sha": "1df1fcea74a3e38f803126cccc7ca931e9111dcbe45c7f125afd72ee26e5d315",
+            "sources": [
+              "workbench/tools/analyzer-worker.js",
+              "workbench/tools/histogram.js"
+            ],
+            "imports": [],
+            "dynamic": []
+          },
+          "js/reviewer.3e8b1b18.js": {
+            "bytes": 4576,
+            "gzip": 1589,
+            "sha": "16110535f7e8dc39b965bbe2a50d9888045b2e40bd45bfc237e7f961f383d945",
+            "sources": [
+              "workbench/tools/reviewer.js"
+            ],
+            "imports": [
+              "js/studio.4a5d9445.js"
+            ],
+            "dynamic": []
+          },
+          "js/studio.4a5d9445.js": {
+            "bytes": 38221,
+            "gzip": 11619,
+            "sha": "a19efb72bbe8e3cf83869019585c80d01b149048e80e8a9a8d0d54ae88315db5",
+            "sources": [
+              "workbench/ledger.js",
+              "workbench/recovery.js",
+              "workbench/studio.js",
+              "workbench/view.js"
+            ],
+            "imports": [],
+            "dynamic": [
+              "js/analysis.fb6e90b1.js",
+              "js/reviewer.3e8b1b18.js"
+            ]
+          },
+          "studio.css": {
+            "bytes": 4367,
+            "gzip": 1430,
+            "sha": "aa9f1d210ad7fdb62f4dd100024591b9a274c5c95b81d5bf9fdd1e1692a580d2",
+            "sources": [],
+            "imports": [],
+            "dynamic": []
+          }
+        },
+        "id": "6c24f9a56a85a15f97058ed3258e72c03147fb15ce93c5aa7a3b375e36bb66c3"
+      },
+      "samples": [
+        {
+          "build": "6c24f9a56a85a15f97058ed3258e72c03147fb15ce93c5aa7a3b375e36bb66c3",
+          "mode": "modular",
+          "workload": "manual-mobile",
+          "sequence": 1,
+          "browser": "141.0.7390.37",
+          "observed": {
+            "roll": "twill-8",
+            "inspect": {
+              "tile": "swatch-02",
+              "center": 156
+            },
+            "mark": {
+              "tile": "swatch-02",
+              "kind": "break",
+              "x": 43,
+              "y": 39
+            }
+          },
+          "timeline": {
+            "resources": [
+              {
+                "name": "studio.css",
+                "at": 73,
+                "step": "home",
+                "worker": false,
+                "elapsed": 89,
+                "rawElapsed": 89,
+                "bytes": 1730,
+                "decoded": 4367,
+                "encoded": 1430,
+                "initiator": "link"
+              },
+              {
+                "name": "js/studio.4a5d9445.js",
+                "at": 73.10000000149012,
+                "step": "home",
+                "worker": false,
+                "elapsed": 126.29999999701977,
+                "rawElapsed": 126.29999999701977,
+                "bytes": 11919,
+                "decoded": 38221,
+                "encoded": 11619,
+                "initiator": "script"
+              },
+              {
+                "name": "api/roll",
+                "at": 205.5,
+                "step": "home",
+                "worker": false,
+                "elapsed": 76.39999999850988,
+                "rawElapsed": 76.39999999850988,
+                "bytes": 701,
+                "decoded": 401,
+                "encoded": 401,
+                "initiator": "fetch"
+              },
+              {
+                "name": "favicon.ico",
+                "at": 235.10000000149012,
+                "step": "home",
+                "worker": false,
+                "elapsed": 0.6000000014901161,
+                "rawElapsed": 0.6000000014901161,
+                "bytes": 0,
+                "decoded": 0,
+                "encoded": 0,
+                "initiator": "other"
+              },
+              {
+                "name": "tiles/twill-8/swatch-01",
+                "at": 284.70000000298023,
+                "step": "home",
+                "worker": false,
+                "elapsed": 471.19999999552965,
+                "rawElapsed": 471.19999999552965,
+                "bytes": 110892,
+                "decoded": 110592,
+                "encoded": 110592,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/twill-8/swatch-02",
+                "at": 810.6000000014901,
+                "step": "inspect",
+                "worker": false,
+                "elapsed": 507.3999999985099,
+                "rawElapsed": 507.3999999985099,
+                "bytes": 120108,
+                "decoded": 119808,
+                "encoded": 119808,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/submissions",
+                "at": 1482,
+                "step": "submit",
+                "worker": false,
+                "elapsed": 76.10000000149012,
+                "rawElapsed": 76.10000000149012,
+                "bytes": 419,
+                "decoded": 119,
+                "encoded": 119,
+                "initiator": "fetch"
+              }
+            ],
+            "tasks": [],
+            "marks": [
+              {
+                "name": "tile-begin",
+                "at": 284.20000000298023
+              },
+              {
+                "name": "tile-end",
+                "at": 764.6000000014901
+              },
+              {
+                "name": "studio-ready",
+                "at": 764.7000000029802
+              },
+              {
+                "name": "tile-begin",
+                "at": 810.2999999970198
+              },
+              {
+                "name": "tile-end",
+                "at": 1320.7999999970198
+              },
+              {
+                "name": "submit-begin",
+                "at": 1479.2000000029802
+              },
+              {
+                "name": "submit-end",
+                "at": 1561.1000000014901
+              }
+            ],
+            "navigation": 926,
+            "segments": [
+              {
+                "step": "home",
+                "begin": 0,
+                "end": 764.7000000029802,
+                "elapsed": 764.7000000029802
+              },
+              {
+                "step": "inspect",
+                "begin": 795.2000000029802,
+                "end": 1440.8999999985099,
+                "elapsed": 645.6999999955297
+              },
+              {
+                "step": "submit",
+                "begin": 1441.8999999985099,
+                "end": 1606.8999999985099,
+                "elapsed": 165
+              }
+            ]
+          },
+          "http": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 626,
+              "elapsed": 0.2097089999997479
+            },
+            {
+              "path": "/studio.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1430,
+              "elapsed": 0.3392909999997755
+            },
+            {
+              "path": "/js/studio.4a5d9445.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11619,
+              "elapsed": 0.08795800000007148
+            },
+            {
+              "path": "/api/roll",
+              "method": "GET",
+              "status": 200,
+              "bytes": 401,
+              "elapsed": 0.15695800000003146
+            },
+            {
+              "path": "/tiles/twill-8/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 110592,
+              "elapsed": 2.892583000000286
+            },
+            {
+              "path": "/tiles/twill-8/swatch-02",
+              "method": "GET",
+              "status": 200,
+              "bytes": 119808,
+              "elapsed": 1.21100000000024
+            },
+            {
+              "path": "/api/submissions",
+              "method": "POST",
+              "status": 200,
+              "bytes": 119,
+              "elapsed": 1.356083000000126
+            }
+          ],
+          "workerBytes": 0
+        },
+        {
+          "build": "6c24f9a56a85a15f97058ed3258e72c03147fb15ce93c5aa7a3b375e36bb66c3",
+          "mode": "modular",
+          "workload": "assisted-review",
+          "sequence": 1,
+          "browser": "141.0.7390.37",
+          "observed": {
+            "roll": "plain-16",
+            "inspect": {
+              "tile": "swatch-02",
+              "center": 105
+            },
+            "flagged": 469,
+            "mark": {
+              "tile": "swatch-02",
+              "kind": "break",
+              "x": 36,
+              "y": 31
+            },
+            "review": "accepted"
+          },
+          "timeline": {
+            "resources": [
+              {
+                "name": "studio.css",
+                "at": 26.700000002980232,
+                "step": "home",
+                "worker": false,
+                "elapsed": 27.799999997019768,
+                "rawElapsed": 27.799999997019768,
+                "bytes": 1730,
+                "decoded": 4367,
+                "encoded": 1430,
+                "initiator": "link"
+              },
+              {
+                "name": "js/studio.4a5d9445.js",
+                "at": 26.80000000447035,
+                "step": "home",
+                "worker": false,
+                "elapsed": 30.5,
+                "rawElapsed": 30.5,
+                "bytes": 11919,
+                "decoded": 38221,
+                "encoded": 11619,
+                "initiator": "script"
+              },
+              {
+                "name": "api/roll",
+                "at": 61.80000000447035,
+                "step": "home",
+                "worker": false,
+                "elapsed": 29.399999998509884,
+                "rawElapsed": 29.399999998509884,
+                "bytes": 1054,
+                "decoded": 754,
+                "encoded": 754,
+                "initiator": "fetch"
+              },
+              {
+                "name": "favicon.ico",
+                "at": 72.60000000149012,
+                "step": "home",
+                "worker": false,
+                "elapsed": 0.8999999985098839,
+                "rawElapsed": 0.8999999985098839,
+                "bytes": 0,
+                "decoded": 0,
+                "encoded": 0,
+                "initiator": "other"
+              },
+              {
+                "name": "tiles/plain-16/swatch-01",
+                "at": 92.10000000149012,
+                "step": "home",
+                "worker": false,
+                "elapsed": 68,
+                "rawElapsed": 68,
+                "bytes": 110892,
+                "decoded": 110592,
+                "encoded": 110592,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/plain-16/swatch-02",
+                "at": 212.89999999850988,
+                "step": "inspect",
+                "worker": false,
+                "elapsed": 74.30000000447035,
+                "rawElapsed": 74.30000000447035,
+                "bytes": 120108,
+                "decoded": 119808,
+                "encoded": 119808,
+                "initiator": "fetch"
+              },
+              {
+                "name": "js/analysis.fb6e90b1.js",
+                "at": 429.70000000298023,
+                "step": "analysis",
+                "worker": false,
+                "elapsed": 29.19999999552965,
+                "rawElapsed": 29.19999999552965,
+                "bytes": 1627,
+                "decoded": 3031,
+                "encoded": 1327,
+                "initiator": "script"
+              },
+              {
+                "name": "js/analyzer-worker.14d54ea0.js",
+                "at": 467,
+                "step": "analysis",
+                "worker": true,
+                "elapsed": null,
+                "rawElapsed": -2.600000001490116,
+                "bytes": 1017,
+                "decoded": 1529,
+                "encoded": 717,
+                "initiator": "other"
+              },
+              {
+                "name": "api/submissions",
+                "at": 552.8000000044703,
+                "step": "submit",
+                "worker": false,
+                "elapsed": 30.299999997019768,
+                "rawElapsed": 30.299999997019768,
+                "bytes": 420,
+                "decoded": 120,
+                "encoded": 120,
+                "initiator": "fetch"
+              },
+              {
+                "name": "js/reviewer.3e8b1b18.js",
+                "at": 663.3999999985099,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 30.30000000447035,
+                "rawElapsed": 30.30000000447035,
+                "bytes": 1889,
+                "decoded": 4576,
+                "encoded": 1589,
+                "initiator": "script"
+              },
+              {
+                "name": "api/reviews",
+                "at": 695.1000000014901,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 31.200000002980232,
+                "rawElapsed": 31.200000002980232,
+                "bytes": 447,
+                "decoded": 147,
+                "encoded": 147,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/reviews/student-demo.337dfe13-82c8-4963-974b-2d308222c402",
+                "at": 783.3000000044703,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 28.099999994039536,
+                "rawElapsed": 28.099999994039536,
+                "bytes": 645,
+                "decoded": 345,
+                "encoded": 345,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/plain-16/swatch-02",
+                "at": 867.3000000044703,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 78.69999999552965,
+                "rawElapsed": 78.69999999552965,
+                "bytes": 120108,
+                "decoded": 119808,
+                "encoded": 119808,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/reviews/student-demo.337dfe13-82c8-4963-974b-2d308222c402",
+                "at": 998.7000000029802,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 30.19999999552965,
+                "rawElapsed": 30.19999999552965,
+                "bytes": 419,
+                "decoded": 119,
+                "encoded": 119,
+                "initiator": "fetch"
+              },
+              {
+                "name": "api/reviews",
+                "at": 1029.5,
+                "step": "teacher",
+                "worker": false,
+                "elapsed": 30.700000002980232,
+                "rawElapsed": 30.700000002980232,
+                "bytes": 446,
+                "decoded": 146,
+                "encoded": 146,
+                "initiator": "fetch"
+              }
+            ],
+            "tasks": [],
+            "marks": [
+              {
+                "name": "tile-begin",
+                "at": 91.89999999850988
+              },
+              {
+                "name": "tile-end",
+                "at": 163
+              },
+              {
+                "name": "studio-ready",
+                "at": 163.10000000149012
+              },
+              {
+                "name": "tile-begin",
+                "at": 212.70000000298023
+              },
+              {
+                "name": "tile-end",
+                "at": 288.3999999985099
+              },
+              {
+                "name": "analysis-begin",
+                "at": 429.5
+              },
+              {
+                "name": "analysis-compute-start",
+                "at": 460
+              },
+              {
+                "name": "analysis-compute-end",
+                "at": 473.30000000447035
+              },
+              {
+                "name": "submit-begin",
+                "at": 550.7000000029802
+              },
+              {
+                "name": "submit-end",
+                "at": 584.7000000029802
+              },
+              {
+                "name": "review-begin",
+                "at": 663.2000000029802
+              }
+            ],
+            "navigation": 925,
+            "segments": [
+              {
+                "step": "home",
+                "begin": 0,
+                "end": 163.10000000149012,
+                "elapsed": 163.10000000149012
+              },
+              {
+                "step": "inspect",
+                "begin": 188.5,
+                "end": 394.6000000014901,
+                "elapsed": 206.10000000149012
+              },
+              {
+                "step": "analysis",
+                "begin": 395.20000000298023,
+                "end": 511.3999999985099,
+                "elapsed": 116.19999999552965
+              },
+              {
+                "step": "submit",
+                "begin": 511.80000000447035,
+                "end": 630.7000000029802,
+                "elapsed": 118.89999999850988
+              },
+              {
+                "step": "teacher",
+                "begin": 631.3000000044703,
+                "end": 1097.6000000014901,
+                "elapsed": 466.29999999701977
+              }
+            ]
+          },
+          "http": [
+            {
+              "path": "/review",
+              "method": "GET",
+              "status": 200,
+              "bytes": 625,
+              "elapsed": 0.157125000000633
+            },
+            {
+              "path": "/studio.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1430,
+              "elapsed": 0.12683300000026065
+            },
+            {
+              "path": "/js/studio.4a5d9445.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11619,
+              "elapsed": 0.06466699999964476
+            },
+            {
+              "path": "/api/roll",
+              "method": "GET",
+              "status": 200,
+              "bytes": 754,
+              "elapsed": 0.12562500000058208
+            },
+            {
+              "path": "/tiles/plain-16/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 110592,
+              "elapsed": 0.6469580000002679
+            },
+            {
+              "path": "/tiles/plain-16/swatch-02",
+              "method": "GET",
+              "status": 200,
+              "bytes": 119808,
+              "elapsed": 0.9692500000001019
+            },
+            {
+              "path": "/js/analysis.fb6e90b1.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1327,
+              "elapsed": 0.5051670000002559
+            },
+            {
+              "path": "/js/analyzer-worker.14d54ea0.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 717,
+              "elapsed": 0.17462499999965075
+            },
+            {
+              "path": "/api/submissions",
+              "method": "POST",
+              "status": 200,
+              "bytes": 120,
+              "elapsed": 1.2160839999996824
+            },
+            {
+              "path": "/js/reviewer.3e8b1b18.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1589,
+              "elapsed": 0.1735419999995429
+            },
+            {
+              "path": "/api/reviews",
+              "method": "GET",
+              "status": 200,
+              "bytes": 147,
+              "elapsed": 0.1865829999997004
+            },
+            {
+              "path": "/api/reviews/student-demo.337dfe13-82c8-4963-974b-2d308222c402",
+              "method": "GET",
+              "status": 200,
+              "bytes": 345,
+              "elapsed": 0.22299999999995634
+            },
+            {
+              "path": "/tiles/plain-16/swatch-02",
+              "method": "GET",
+              "status": 200,
+              "bytes": 119808,
+              "elapsed": 0.2946670000001177
+            },
+            {
+              "path": "/api/reviews/student-demo.337dfe13-82c8-4963-974b-2d308222c402",
+              "method": "POST",
+              "status": 200,
+              "bytes": 119,
+              "elapsed": 0.40854100000069593
+            },
+            {
+              "path": "/api/reviews",
+              "method": "GET",
+              "status": 200,
+              "bytes": 146,
+              "elapsed": 0.17870899999979883
+            }
+          ],
+          "workerBytes": 717
+        },
+        {
+          "build": "6c24f9a56a85a15f97058ed3258e72c03147fb15ce93c5aa7a3b375e36bb66c3",
+          "mode": "modular",
+          "workload": "clean-check",
+          "sequence": 1,
+          "browser": "141.0.7390.37",
+          "observed": {
+            "roll": "dense-8",
+            "inspect": {
+              "tile": "swatch-01",
+              "center": 163
+            },
+            "flagged": 0
+          },
+          "timeline": {
+            "resources": [
+              {
+                "name": "studio.css",
+                "at": 27.69999999552965,
+                "step": "home",
+                "worker": false,
+                "elapsed": 26.700000002980232,
+                "rawElapsed": 26.700000002980232,
+                "bytes": 1730,
+                "decoded": 4367,
+                "encoded": 1430,
+                "initiator": "link"
+              },
+              {
+                "name": "js/studio.4a5d9445.js",
+                "at": 27.799999997019768,
+                "step": "home",
+                "worker": false,
+                "elapsed": 30.80000000447035,
+                "rawElapsed": 30.80000000447035,
+                "bytes": 11919,
+                "decoded": 38221,
+                "encoded": 11619,
+                "initiator": "script"
+              },
+              {
+                "name": "api/roll",
+                "at": 63.29999999701977,
+                "step": "home",
+                "worker": false,
+                "elapsed": 24.899999998509884,
+                "rawElapsed": 24.899999998509884,
+                "bytes": 701,
+                "decoded": 401,
+                "encoded": 401,
+                "initiator": "fetch"
+              },
+              {
+                "name": "favicon.ico",
+                "at": 75.10000000149012,
+                "step": "home",
+                "worker": false,
+                "elapsed": 1.6999999955296516,
+                "rawElapsed": 1.6999999955296516,
+                "bytes": 0,
+                "decoded": 0,
+                "encoded": 0,
+                "initiator": "other"
+              },
+              {
+                "name": "tiles/dense-8/swatch-01",
+                "at": 89.29999999701977,
+                "step": "home",
+                "worker": false,
+                "elapsed": 149.20000000298023,
+                "rawElapsed": 149.20000000298023,
+                "bytes": 123180,
+                "decoded": 122880,
+                "encoded": 122880,
+                "initiator": "fetch"
+              },
+              {
+                "name": "tiles/dense-8/swatch-01",
+                "at": 286.69999999552965,
+                "step": "inspect",
+                "worker": false,
+                "elapsed": 148.10000000149012,
+                "rawElapsed": 148.10000000149012,
+                "bytes": 123180,
+                "decoded": 122880,
+                "encoded": 122880,
+                "initiator": "fetch"
+              },
+              {
+                "name": "js/analysis.fb6e90b1.js",
+                "at": 602.1000000014901,
+                "step": "analysis",
+                "worker": false,
+                "elapsed": 30.599999994039536,
+                "rawElapsed": 30.599999994039536,
+                "bytes": 1627,
+                "decoded": 3031,
+                "encoded": 1327,
+                "initiator": "script"
+              },
+              {
+                "name": "js/analyzer-worker.14d54ea0.js",
+                "at": 642.5,
+                "step": "analysis",
+                "worker": true,
+                "elapsed": null,
+                "rawElapsed": -3,
+                "bytes": 1017,
+                "decoded": 1529,
+                "encoded": 717,
+                "initiator": "other"
+              }
+            ],
+            "tasks": [],
+            "marks": [
+              {
+                "name": "tile-begin",
+                "at": 89.10000000149012
+              },
+              {
+                "name": "tile-end",
+                "at": 243.19999999552965
+              },
+              {
+                "name": "studio-ready",
+                "at": 243.19999999552965
+              },
+              {
+                "name": "tile-begin",
+                "at": 286.5
+              },
+              {
+                "name": "tile-end",
+                "at": 437
+              },
+              {
+                "name": "analysis-begin",
+                "at": 601.7999999970198
+              },
+              {
+                "name": "analysis-compute-start",
+                "at": 634.1999999955297
+              },
+              {
+                "name": "analysis-compute-end",
+                "at": 649.8999999985099
+              }
+            ],
+            "navigation": 926,
+            "segments": [
+              {
+                "step": "home",
+                "begin": 0,
+                "end": 243.19999999552965,
+                "elapsed": 243.19999999552965
+              },
+              {
+                "step": "inspect",
+                "begin": 264.69999999552965,
+                "end": 565.1000000014901,
+                "elapsed": 300.40000000596046
+              },
+              {
+                "step": "analysis",
+                "begin": 565.6999999955297,
+                "end": 702.1000000014901,
+                "elapsed": 136.40000000596046
+              }
+            ]
+          },
+          "http": [
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 626,
+              "elapsed": 0.10849999999936699
+            },
+            {
+              "path": "/studio.css",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1430,
+              "elapsed": 0.10033300000031886
+            },
+            {
+              "path": "/js/studio.4a5d9445.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 11619,
+              "elapsed": 0.05283300000064628
+            },
+            {
+              "path": "/api/roll",
+              "method": "GET",
+              "status": 200,
+              "bytes": 401,
+              "elapsed": 0.1224579999998241
+            },
+            {
+              "path": "/tiles/dense-8/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 122880,
+              "elapsed": 95.33037499999955
+            },
+            {
+              "path": "/tiles/dense-8/swatch-01",
+              "method": "GET",
+              "status": 200,
+              "bytes": 122880,
+              "elapsed": 90.37908299999981
+            },
+            {
+              "path": "/js/analysis.fb6e90b1.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 1327,
+              "elapsed": 0.1891249999998763
+            },
+            {
+              "path": "/js/analyzer-worker.14d54ea0.js",
+              "method": "GET",
+              "status": 200,
+              "bytes": 717,
+              "elapsed": 0.16170800000054442
+            }
+          ],
+          "workerBytes": 717
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "left": "a011babcffada1ec241028d923babe5241bd702bfffa5ca74b413a74c49743f8",
+    "right": "6c24f9a56a85a15f97058ed3258e72c03147fb15ce93c5aa7a3b375e36bb66c3",
+    "deltas": [
+      {
+        "workload": "manual-mobile",
+        "changes": {
+          "homeMs": -9.799999997019768,
+          "homeBytes": -1932,
+          "inspectMs": -28.30000000447035,
+          "inspectBytes": 0,
+          "submitMs": -0.3999999985098839,
+          "submitBytes": 0,
+          "blocking": 0,
+          "workerBytes": 0
+        }
+      },
+      {
+        "workload": "assisted-review",
+        "changes": {
+          "homeMs": 0.7000000029802322,
+          "homeBytes": -1932,
+          "inspectMs": -20.399999998509884,
+          "inspectBytes": 0,
+          "analysisMs": 20.799999997019768,
+          "analysisBytes": 1627,
+          "submitMs": 1.7999999970197678,
+          "submitBytes": 0,
+          "teacherMs": 14.399999998509884,
+          "teacherBytes": 1889,
+          "blocking": 0,
+          "workerBytes": 0
+        }
+      },
+      {
+        "workload": "clean-check",
+        "changes": {
+          "homeMs": -2.7000000029802322,
+          "homeBytes": -1932,
+          "inspectMs": 12.800000004470348,
+          "inspectBytes": 0,
+          "analysisMs": 35,
+          "analysisBytes": 1627,
+          "blocking": 0,
+          "workerBytes": 0
+        }
+      }
+    ],
+    "initialGzipDelta": -1932
+  },
+  "passed": true
+}

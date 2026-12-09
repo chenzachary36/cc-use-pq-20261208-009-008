@@ -8,7 +8,8 @@
     "test":"node --test --test-concurrency=1 tests/*.test.js",
     "build":"node loom.js build",
     "start":"node loom.js serve",
-    "acceptance":"node loom.js accept"
+    "acceptance":"node loom.js accept",
+    "recovery":"node loom.js recovery"
   },
   "dependencies":{
     "playwright-core":"1.56.0",

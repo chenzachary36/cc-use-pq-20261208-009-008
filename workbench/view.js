@@ -19,10 +19,20 @@ export function optionList(id,options) {
   return select;
 }
 
+export class HttpError extends Error {
+  constructor(message,status,body=null) {
+    super(message);
+    this.name = 'HttpError';
+    this.status = status;
+    this.body = body;
+  }
+}
+
 export async function api(path,options={}) {
   const response = await fetch(path,options);
-  const body = await response.json();
-  if (!response.ok) throw new Error(body.error ?? '服务暂不可用');
+  let body = null;
+  try { body = await response.json(); } catch { /* 非 JSON 错误响应 */ }
+  if (!response.ok) throw new HttpError(body?.error ?? '服务暂不可用',response.status,body);
   return body;
 }
 

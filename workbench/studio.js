@@ -1,8 +1,10 @@
 import {element,control,optionList,api,post,position,tileBytes,paint} from './view.js';
+import {createRecovery} from './recovery.js';
 
 const root = document.querySelector('main');
 const output = document.querySelector('#status');
-const state = {roll:null,current:null,pixels:null,marks:[],selection:0,analysis:0,submission:null};
+const state = {roll:null,current:null,pixels:null,marks:[],selection:0,analysis:0};
+let sending = false;
 const canvas = element('canvas','',{id:'swatch','aria-label':'练习布面'});
 const tiles = element('nav','',{id:'tiles','aria-label':'练习图块'});
 const classify = optionList('classify',[['break','断纱'],['stain','污点'],['knot','结节']]);
@@ -18,16 +20,28 @@ const picture = element('section','',{class:'picture'});
 picture.append(canvas);
 controls.append(classify,analysis,remove,student,submit,summary);
 if (document.body.dataset.station === 'review') controls.append(review);
-root.append(tiles,controls,picture,feedback);
+
+const recovery = createRecovery({
+  getRoll:() => state.roll,
+  getStudent:() => student.value,
+  setStudentValue:value => { student.value = value; },
+  getMarks:() => state.marks,
+  replaceMarks:marks => { state.marks = marks; },
+  redraw,
+  setStatus:text => { output.textContent = text; },
+});
+root.append(tiles,controls,picture,recovery.panel,feedback);
 
 function redraw() {
+  const busy = sending || recovery.isSubmitting();
   if (state.current && state.pixels) {
     paint(canvas,state.current,state.pixels,state.marks.filter(mark => mark.tile === state.current.id));
   }
   summary.textContent = '标记 ' + state.marks.length + ' 处';
   summary.dataset.amount = state.marks.length;
-  remove.disabled = !state.marks.length || Boolean(state.submission?.sending);
-  submit.disabled = Boolean(state.submission?.sending);
+  remove.disabled = !state.marks.length || busy;
+  submit.disabled = busy;
+  student.disabled = busy;
 }
 
 async function selectTile(tile) {
@@ -51,6 +65,7 @@ async function selectTile(tile) {
     canvas.dataset.ready = 'true';
     canvas.dataset.tile = tile.id;
     analysis.disabled = false;
+    recovery.noteTile(tile.id);
     output.textContent = '图块 ' + tile.id + ' 可标注';
     performance.mark('tile-end');
   } catch (error) {
@@ -61,7 +76,7 @@ async function selectTile(tile) {
 }
 
 canvas.addEventListener('click',event => {
-  if (!state.pixels || state.submission?.sending) return;
+  if (!state.pixels || sending || recovery.isSubmitting()) return;
   const mark = {tile:state.current.id,kind:classify.value,
     ...position(canvas,event.clientX,event.clientY)};
   if (state.marks.length >= 120) {
@@ -71,15 +86,15 @@ canvas.addEventListener('click',event => {
   if (!state.marks.some(item => item.tile === mark.tile && item.x === mark.x &&
       item.y === mark.y && item.kind === mark.kind)) {
     state.marks.push(mark);
-    state.submission = null;
+    recovery.onMarksChanged();
     redraw();
   }
 });
 
 remove.addEventListener('click',() => {
-  if (state.submission?.sending) return;
+  if (sending || recovery.isSubmitting()) return;
   state.marks.pop();
-  state.submission = null;
+  recovery.onMarksChanged();
   redraw();
 });
 
@@ -109,32 +124,24 @@ review.addEventListener('click',async () => {
 });
 
 student.addEventListener('change',() => {
-  if (!state.submission?.sending) state.submission = null;
+  if (!sending) recovery.onStudentChanged();
 });
 
 submit.addEventListener('click',async () => {
-  if (!state.roll || state.submission?.sending) return;
-  if (!state.submission) {
-    state.submission = {request:crypto.randomUUID(),student:student.value,roll:state.roll.id,marks:[...state.marks]};
-  }
-  const current = state.submission;
-  current.sending = true;
-  student.disabled = true;
+  if (!state.roll || sending) return;
+  sending = true;
   redraw();
   delete output.dataset.receipt;
   performance.mark('submit-begin');
   try {
-    const receipt = await post('/api/submissions',{
-      request:current.request,student:current.student,roll:current.roll,marks:current.marks,
-    });
+    const receipt = await recovery.submitMain();
     output.dataset.receipt = receipt.id;
-    output.textContent = '已提交 ' + receipt.marked + ' 个标记';
+    output.textContent = '已提交 ' + receipt.marked + ' 个标记，回执 ' + receipt.id;
     performance.mark('submit-end');
   } catch (error) {
     output.textContent = error.message;
   } finally {
-    current.sending = false;
-    student.disabled = false;
+    sending = false;
     redraw();
   }
 });
@@ -149,8 +156,10 @@ async function boot() {
       choice.addEventListener('click',() => selectTile(tile));
       tiles.append(choice);
     }
+    const restored = recovery.hydrate();
     redraw();
-    await selectTile(state.roll.tiles[0]);
+    const initial = state.roll.tiles.find(tile => tile.id === restored.restoreTile) ?? state.roll.tiles[0];
+    await selectTile(initial);
     if (canvas.dataset.ready !== 'true') throw new Error('首张图块无法显示');
     document.body.dataset.ready = 'true';
     performance.mark('studio-ready');
